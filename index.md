@@ -54,6 +54,8 @@ A tool designed to organize and manage periodic events, built using:
 
 ### [GOCHIP8-EMU](https://github.com/GenericDrugs/GO8-CHIP8)
 
+<img src="/assets/petdogchip8.png" alt="CHIP8" width="400"/>
+
 CHIP-8 emulator to learn the basics of emulating hardware
 
 - **GOLANG** Chosen Language for the emulator
