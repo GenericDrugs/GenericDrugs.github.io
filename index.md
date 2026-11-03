@@ -51,6 +51,13 @@ A tool designed to organize and manage periodic events, built using:
 - **Jetpack Compose** for UI (supports Web and Android platforms)
 - **Kotlin Multiplatform (Alpha)** for shared code across Android and desktop environments
 
+### [GOCHIP8-EMU](https://github.com/GenericDrugs/GO8-CHIP8)
+
+CHIP-8 emulator to learn the basics of emulating hardware
+
+- **GOLANG** Chosen Language for the emulator
+- **gosdl2** SDL2 binding for go to draw the CHIP-8 graphics
+
 ## Experience 💼
 
 | Role                                                                                                | Duration       |
