@@ -34,6 +34,7 @@ where I get to apply my passion and skills every day to solve complex challenges
 - **Html**
 - **React**
 - **Python**
+- **GO**
 
 ### Cloud Platforms
 
@@ -80,10 +81,15 @@ CHIP-8 emulator to learn the basics of emulating hardware
 - **Titanfall 2**
 - **Cyberpunk 2077**
 - **Warhammer 40,000: Space Marine 2**
-- **Persona 3 Reload**
 - **Pokemon Leaf Green**
+- **Pokemon White**
 - **Ultrakill**
 - **Hades**
+- **DeltaRune**
+- **Persona 3 Reload**
+- **Persona 4 Golden**
+- **Persona 5 Royal**
+- **Abiotic Factor**
 
 ## Contact Me 🔗
 
